@@ -1,7 +1,7 @@
 [project]
 name = "pac-man"
 version = "0.1.0"
-description = "mleitao's and ohaponiu's pac-man project"
+description = "mleitao's and pficcare's pac-man project"
 requires-python = ">=3.10"
 dependencies = ["mazegenerator", "pygame-ce"]
 
